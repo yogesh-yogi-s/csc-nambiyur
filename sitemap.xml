@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Home Page -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- About the Founder -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/about-founder.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Courses Main Page -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Individual Courses -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/dca.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/dca-programming.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/adda.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/adad.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/cloud-computing.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/ai-data-science.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/data-analytics.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Course Subtopics (DCA example) -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/dca/windows.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/dca/ms-office.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cscnambiyur.rf.gd/courses/dca/internet.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Infrastructure -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/infrastructure.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact / GPS Location -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/contact.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Testimonials -->
+  <url>
+    <loc>https://cscnambiyur.rf.gd/testimonials.html</loc>
+    <lastmod>2025-09-29T11:29:31+00:00</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

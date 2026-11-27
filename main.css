@@ -1,0 +1,704 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+height: auto; /*75*/
+  display: flex;
+  align-items: center;
+  /* background-image: linear-gradient(135deg,#ffbb00 0%, #ffffff 50%); */
+  background-image: linear-gradient(135deg, #ffffff 10%, #fadd85 40%, #f0f0f0);
+
+}
+
+
+.logo-img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+html, body {
+cursor: url('./cursor\ \(1\).cur'), auto;
+
+}
+
+
+/* .mr-explore{
+}
+.sevuru{
+   position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bg-set-anchor{
+    background-color:#ffbb00;
+  height: 50px;
+  width: 100px;
+  color: #1d180c;
+  border-radius: 10px
+  
+}
+.pain{
+    position: absolute;
+  right: 15px;
+  top: 10px;
+  animation: fade_in 9s ease-in-out infinite;
+}
+
+.pain:nth-child(1){
+    font-size: 1rem;
+    animation-delay: 0s;
+}
+.pain:nth-child(2){
+    font-size:1rem;
+    animation-delay: -3s;
+    
+}
+.pain:nth-child(3){
+    font-size: 1rem;
+    animation-delay: -6s;
+    
+}
+@keyframes fade_in {
+    0%,5%,100%{
+        opacity: 1;
+    }
+    20%,80%{
+        opacity: 0;
+    }
+} */
+
+.CSC-head {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+}
+
+
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  transition: all 0.2s linear;
+  font-weight: 600 !important;
+  font-size: 1rem !important;
+
+}
+
+.nav-link:hover {
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  /* transform: scale(1.05); */
+  /* transform: skewY(2deg) scale(1.05); */
+  font-weight: 800 !important;
+  /* box-shadow: inset -2px -2px 5px  grey, inset 2px 2px 5px white; */
+  font-size: 0.9rem !important;
+  color: #ffbb00 !important;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 50%;
+  bottom: -3px;
+  transform: translateX(-50%);
+  background-image: linear-gradient(to right, #fffbe6, #fff2cc, #ffe699);
+  transition: all 0.4s ease 0.1s;
+  border-radius: 3px;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+
+}
+
+.nav-link:focus::after {
+  width: 100%;
+
+}
+
+.navbar-toggler {
+  border: none !important;
+  background: transparent;
+  box-shadow: none !important;
+}
+
+
+.hero-section {
+  background-size: cover;
+  height: 85vh;
+  background: linear-gradient(120deg, #f8fafc 0%, #fcf4e21b 100%);
+  margin: auto;
+  
+  text-align: center;
+position: relative;
+ 
+ 
+}
+
+.hero-svg-wave-custom {
+  position: absolute;
+  width: 100%;
+ left: 0;
+  bottom: 0px;
+  z-index: 1;
+}
+
+.hero-svg-wave-custom svg {
+  width: 100%;
+  height: 100;
+}
+
+.hero-svg-wave-custom svg path {
+  /* Linear gradient effect using SVG's own gradient */
+  fill: url(#heroWaveGradient);
+}
+
+/* You need to define the SVG linearGradient with id="heroWaveGradient" in your SVG markup, for example:
+      <defs>
+      </defs>
+      */
+
+
+.welcome-title {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+
+}
+
+.glass-text-box {
+  background: rgba(0, 0, 0, 0.301);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px 30px;
+  text-align: center;
+
+}
+
+.her-sub {
+  font-weight: 500;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.E-course {
+  border: 0px;
+  background-color: #ffbb00;
+  color: #1d180c;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 0.2s linear;
+  text-decoration: none;
+  margin-top: 30px;
+  font-weight: 800;
+}
+
+.E-course:hover {
+  border: 0px;
+  background-color: transparent;
+  color: #ffbb00;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 10px;
+  transform: translateY(-5px);
+  border-radius: 15px;
+  padding: 5px 15px;
+  text-decoration: none;
+}
+
+.course-section {
+  height: 100%;
+  width: 100%;
+  background-color: #000000;
+
+}
+
+.course-heading {
+  color: blanchedalmond;
+
+}
+
+.course-explanation {
+  color: #a18845;
+}
+
+.course-overview-list {
+  width: 100%;
+  flex-wrap: wrap;
+  display: flex;
+
+}
+
+.course-overview-item {
+
+  /* width: 150px; */
+  padding: 15px;
+  text-align: center;
+  margin-top: 20px;
+
+}
+
+.course-overview-item:hover {
+  /* display: block; */
+  border: 1px solid grey;
+  border-radius: 10px;
+  transition: all 2.2s linear;
+  /* transform: translateX(20px); */
+
+}
+
+.course-overview-item:hover .explore-course-btn {
+  display: inline;
+  border: 0;
+  border-radius: 10px;
+  background-color: #ffbb00;
+
+
+}
+
+.Explore-btn:hover {
+  background-color: transparent;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 5px;
+}
+
+.course-overview-item:hover .fig-caption {
+  /* transition: all 2s linear; */
+  transform: translateY(25px);
+  /* margin-top: 10px; */
+
+}
+
+.course-overview-item:hover .course-overview-image {
+  /* transition: all 2s linear; */
+  transform: scale(1.5);
+
+}
+
+.course-overview-image {
+  height: 100px;
+  border-radius: 10px;
+}
+
+.fig-caption {
+  margin-top: 10px;
+  transition: all 0.2s linear;
+  white-space: wrap;
+}
+
+
+.explore-course-btn {
+  text-align: center;
+  display: none;
+  border: 1px solid #a18845;
+  padding: 5px 22px;
+  border-radius: 5px;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  /* box-shadow: inset 2px 2px 5px grey,inset -2px -2px 5px grey; */
+
+}
+
+
+.trending-courses-section {
+  border-radius: 1rem;
+  padding: 3rem 1rem;
+  box-shadow: 2px 2px 16px rgba(255, 255, 255, 0.06);
+  border: 1px solid gray;
+}
+
+.trending-courses-section:hover {
+  box-shadow: 5px 5px 16px rgba(255, 255, 255, 0.839);
+
+}
+
+.trending-title {
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #dddcdc;
+}
+
+.trending-course-card {
+  background: #000000;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 8px rgba(255, 255, 255, 0.144);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.trending-course-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 4px 24px rgba(43, 188, 65, 0.587);
+}
+
+.trending-course-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 0.5rem;
+  background: #fff3e0;
+  box-shadow: 0 1px 4px rgba(255, 87, 34, 0.08);
+}
+
+
+.Explore-btn {
+  text-decoration: none;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.course-overview-title {
+  color: #ffbb00;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+}
+
+.course-overview-description {
+  color: #fff2cc;
+  text-wrap: wrap;
+}
+
+.founder {
+  height: 100%;
+  width: 100%;
+}
+
+
+
+
+.founder-span {
+  letter-spacing: 5px;
+  color: #ffbb00;
+  font-family: "Noto sans", sans-serif;
+  margin-bottom: 0px;
+  text-align: center;
+  display: block;
+  font-weight: 800;
+}
+
+.CSC-span {
+  letter-spacing: 5px;
+  color: #2d8dd6;
+  font-family: 'Manrope', sans-serif;
+  margin-bottom: 0px;
+  text-align: center;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.itemperumal:hover {
+  transform: scale(1.05);
+
+}
+
+.itemperumal {
+  box-sizing: border-box;
+  transition: transform 0.3s;
+  box-shadow: 2px 2px 10px grey,
+    -2px -2px 10px white;
+  border-radius: 5px;
+  width: 50%;
+  height: 100%;
+}
+
+.about-container {
+  font-size: 1rem;
+}
+
+
+.whychoose-us {
+  background: linear-gradient(45deg, #0ea5e9 0%, #2d3748 100%);
+}
+
+.whychoose-title {
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.whychoose-highlight {
+  color: #ffd700;
+}
+
+.whychoose-card {
+  background: rgba(255, 255, 255, 0.196) !important;
+  border: 0;
+  box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.08);
+  /* transition: all 0.2s ease-in; */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.4s cubic-bezier(.4, 2, .6, 1),
+    box-shadow 0.3s;
+  /* perspective for 3D effect */
+  perspective: 600px;
+
+}
+
+.whychoose-card:hover {
+  transform: rotateX(20deg);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.22);
+  z-index: 2;
+
+}
+
+.whychoose-icon {
+  color: #0ea5e9;
+  font-size: 2rem;
+}
+
+.whychoose-desc {
+  font-size: 0.98rem;
+}
+
+.teachingsection {
+  height: 100%;
+  display: flex;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+  padding-bottom: 10%;
+
+}
+
+.teaching-title {
+  font-weight: 700;
+  color: #2d3748;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.akkas-profile {
+  flex-basis: 50%;
+  flex-grow: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem 1rem 1.5rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  height: 270px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.akkas-profile:hover {
+
+  border: 1px solid grey;
+  opacity: 1;
+}
+
+.akas-photos {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #207baf;
+  /* transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); */
+  transition: all 0.5s ease-in-out;
+
+}
+
+.akkas-profile:hover .akas-photos {
+  transform: perspective(300px) scale(2.05) translateY(-25px);
+  box-sizing: border-box;
+  box-shadow: 0px 2px 10px rgb(144, 142, 142);
+
+}
+
+.akkas-img-wrapper {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  /* overflow: hidden; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+
+.akkas-name {
+  font-weight: 600;
+  color: #6f909f;
+  font-size: 1.1rem;
+}
+
+#panoramasmall {
+  margin: 0 auto;
+  height: 370px;
+  width: 370px;
+  border-radius: 100%;
+  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.822);
+}
+
+#panorama {
+  margin: 0 auto;
+  height: 500px;
+  width: 500px;
+  border-radius: 100%;
+  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.822);
+}
+
+
+.infrastructure {
+  height: 100%;
+  width: 100%;
+  padding: 10px 0px 10px 0px;
+  background: linear-gradient(135deg, transparent 0 40px, #18776a 50%, white 50%);
+}
+
+.infrastructure-title {
+  color: #ffe699;
+  /* color: #dfe6e9;  Light Silverish Gray */
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+}
+
+.infrastructure-description {
+  color: #34495e;
+  /* Deep Slate Blue */
+  font-size: 0.9rem;
+  font-weight: 500;
+  font-family: 'Manrope', sans-serif;
+}
+
+
+.nambiyur-founders {
+  border-radius: 16px;
+  background-image: linear-gradient(135deg, #ffffff 50%, #2d8dd609 50%);
+}
+
+.event-overview-list {
+  width: auto;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  margin: 10px;
+  border: 0px !important;
+}
+
+.welcomesection {
+  height: 100vh;
+  background-image: linear-gradient(135deg, #fffbe600 10%, #fadd85fb 50%, #ffe69900);
+  opacity: 1;
+  animation: welcome-text 2s linear;
+  position: relative;
+place-content: center;
+
+}
+
+.navigation {
+  position: absolute;
+  bottom: 50px;
+  animation: navigate-to 7s ease-in-out;
+  
+}
+@keyframes navigate-to {
+  0%{
+    opacity: 0;
+    transform: scale(2.5)
+  }
+  50%{
+    opacity: 0;
+  }
+  100%{
+    opacity:1;
+    transform: scale(1);
+  }
+}
+
+
+.welcome-text {
+  /* transition: all 5s ease; */
+  /* border-radius: 3px; */
+  color: rgb(202, 146, 26);
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+/* Or for Manrope */
+h1,
+h2,
+h3 {
+  font-family: 'Manrope', sans-serif;
+}
+
+@keyframes welcome-text {
+  from {
+    opacity:0;
+  }
+
+  to {
+    opacity:1;
+  }
+}
+
+.nambi {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  
+  border-right: 2px solid #ffbb00;
+  animation: nambi-typing 5s ease-in-out forwards, nambi-cursor 0.5s steps(1) infinite;
+}
+
+@keyframes nambi-typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes nambi-cursor {
+  0%, 100% {
+    border-color: #c0982b;
+  }
+  50% {
+    border-color: transparent;
+  }
+}
+.image {
+  display: inline-block;
+  animation: hand-icon 2s linear infinite;
+}
+
+@keyframes hand-icon {
+  0% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(-20deg);
+  }
+  100% {
+    transform: rotate(10deg);
+  }
+}
+
+.call{
+  position: fixed;
+  bottom: 10%;
+  right: 30px;
+}
